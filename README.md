@@ -1,16 +1,24 @@
-## Hi there 👋
+About Aloshi Kizhakke Vengalath Kandi
 
-<!--
-**aloshikvk/aloshikvk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aloshi Kizhakke Vengalath Kandi (also known online as Aloshi kvk) is a student, programmer, novelist, and content creator with interests in mathematics, physics, and sequence research (including contributions to the OEIS). Across social platforms and writing projects, their work spans technical building, speculative fiction, and film/series recommendations.
 
-Here are some ideas to get you started:
+Writing & Novels
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ * Published / Written Works: Slashes on the Void (Volumes 1–3)
+ * Upcoming Project: Collide: Perfect Crime vs. Perfect Investigation
+
+Focus Areas
+
+ * Programming and software experimentation
+ * Mathematics, integer sequences, and physics
+ * Fiction writing and worldbuilding
+ * Film, series, and anime discovery and recommendations
+   
+Profiles & Contact
+
+ * OEIS: oeis.org/wiki/User:Aloshi_Kizhakke_Vengalath_Kandi
+ * GitHub: github.com/aloshikvk
+ * YouTube: youtube.com/@aloshikvk-official
+ * Instagram: instagram.com/aloshikvk
+ * X: x.com/aloshikvk
+ * Email: aloshikvksov@gmail.com
